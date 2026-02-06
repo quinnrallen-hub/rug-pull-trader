@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "totalTrades": 0,
+    "winningTrades": 0,
+    "losingTrades": 0,
+    "totalProfit": 0,
+    "totalLoss": 0,
+    "maxDrawdown": 0,
+    "peakBalance": 10000,
+    "portfolioValue": 10000,
+    "cash": 10000,
+    "initialCapital": 10000,
+    "totalReturn": 0,
+    "totalReturnPercent": 0,
+    "winRate": 0,
+    "avgWin": 0,
+    "avgLoss": 0,
+    "profitFactor": 0,
+    "openPositions": 0,
+    "closedPositions": 0
+  },
+  "openPositions": [],
+  "closedTrades": [],
+  "tradeHistory": []
+}
